@@ -1,0 +1,70 @@
+THE CROODS OFFLINE - BALANCE VALUES
+====================================
+Edit only the numbers after the "=" sign, then send me the whole file back.
+Lines starting with # are notes. "Original" is how the game shipped.
+All times are in MINUTES unless the name says HOURS. Cycle/eating/visit times must be whole numbers, 1 or more.
+Multipliers can have decimals (1.5, 0.75, ...). 1.0 means "unchanged".
+
+The values below are the balanced preset I proposed (a few check-ins a day, slow pacing).
+To get the original game back, use the Original value of every line.
+
+
+# ---------------- BERRY BUSH ----------------
+# How long one berry harvest takes.                      Original: 2
+BUSH_CYCLE_MINUTES = 1.2
+
+# Berries per harvest (original 16 / 24 / 38 / 54 by bush level) times this.   Original: 1.0
+BUSH_YIELD_MULTIPLIER = 1.6
+
+
+# ---------------- CREATURE HOMES (habitats) ----------------
+# How long one production cycle is.                      Original: 5
+HOME_CYCLE_MINUTES = 3
+
+# Items produced per cycle (original 3, Bear Owl 5, Walking Whale 10) times this.  Original: 1.0
+# 1.33 turns 3 into 4.
+HOME_ITEMS_PER_CYCLE_MULTIPLIER = 1.33
+
+# Storage cap of a home (original 16 / 24 / 32) times this. Bigger = you can leave it longer
+# before it is full. It does NOT make the game faster.   Original: 1.0
+HOME_STORAGE_CAP_MULTIPLIER = 2
+
+
+# ---------------- BUILD AND UPGRADE TIMES ----------------
+# All building / upgrading of homes (the waiting for a new creature) times this.
+# 1.0 = as shipped, 0.5 = half as long, 2 = twice as long.   Original: 1.0
+BUILD_UPGRADE_TIME_MULTIPLIER = 0.5
+
+# No build or upgrade may take longer than this (the original Zeaver home takes 8 days = 11520).
+# Original: no limit (put 99999 for no limit).
+MAX_BUILD_MINUTES = 1440
+
+
+# ---------------- OTHER TIMERS ----------------
+# How long a creature eats after you feed it.            Original: 5
+EATING_MINUTES = 5
+
+# Trap catch time and trap build time times this.        Original: 1.0
+TRAP_TIME_MULTIPLIER = 1.0
+
+# Rocks / trees that respawn after being cleared (HOURS, min and max).   Original: 4 and 8
+RESPAWN_HOURS_MIN = 2
+RESPAWN_HOURS_MAX = 4
+
+# How often wild creatures visit your valley.            Original: 10
+WILD_VISIT_MINUTES = 7
+
+
+# ---------------- NOT COVERED ----------------
+# Prices, XP, quest rewards, the daily bonus and speed-up prices stay as they are.
+# If you want to change one of those, write it here in your own words and I will look at it:
+#
+
+
+
+# ---------------- EXPERIENCE (LEVELLING) ----------------
+# XP needed for each level ABOVE the level below is multiplied by this. 1.0 = the default curve.
+# (The curve itself is a reconstruction; the original tables could not be recovered.)
+# Levels up to and including XP_SCALE_FROM_LEVEL stay as they are, so nobody loses a level.
+XP_REQUIRED_MULTIPLIER = 3
+XP_SCALE_FROM_LEVEL = 11
