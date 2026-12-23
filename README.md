@@ -44,6 +44,6 @@ provides the reconstructed server data tables. Check that project for its own te
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
 
 ## Limits (honest list)
-- The phone must run 32-bit ARM code (`armeabi-v7a`). Most phones still do; a phone without 32-bit support cannot run this game.
+- The phone must support running 32-bit ARM applications (`armeabi-v7a`). If your device is 64-bit-only and lacks native 32-bit support, you may need a compatibility solution such as Armbat to run the game.
 - Tested by the author on one phone (Android 17). The sandbox used to write the code cannot run the game, so every behaviour change needs a test on a real device.
 - Not tested on device: achievement coin rewards and berry-bush upgrades paid in coins (see CHANGELOG).
