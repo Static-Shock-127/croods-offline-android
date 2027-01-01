@@ -3,18 +3,17 @@
 ## 1. What you need
 - **Linux** (tested on Debian/Ubuntu). macOS/Windows: use WSL or a Linux VM.
 - Python 3.8+ and `pip install -r requirements.txt` (only `cryptography`).
-- JDK 8 or newer (`javac`, `keytool`).
-- `zipalign`, `apksigner`, `dalvik-exchange` (the `dx` tool) and the Android API 23 `android.jar`.
+- JDK 8 or newer (`keytool`).
+- `zipalign`, `apksigner` and `smali`.
 
 Debian/Ubuntu:
 ```
-sudo apt install openjdk-17-jdk zipalign apksigner dalvik-exchange libandroid-23-java python3-pip
+sudo apt install openjdk-17-jdk zipalign apksigner smali python3-pip
 pip install -r requirements.txt --break-system-packages    # or use a virtualenv
 ```
 Other distributions (Arch, Fedora, ...): install the Android SDK **build-tools** (they contain `zipalign` and `apksigner`; `dx`
 is in build-tools up to version 30) and the **platform android-23** package. The build script expects the jar at
-`/usr/lib/android-sdk/platforms/android-23/android.jar` and a command named `dalvik-exchange`; if yours differ, edit
-`compile_java()` in `build_phone.py` (two lines). This path has not been tested outside Debian.
+This path has not been tested outside Debian.
 
 Run `./check_env.sh` to see what is missing.
 

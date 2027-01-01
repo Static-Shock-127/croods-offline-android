@@ -12,8 +12,10 @@ It is unofficial, non-commercial preservation tooling. Read README.md and DISCLA
 
 ## Layout
 - `build_phone.py` builds, aligns and signs the APK. `axml_patch.py` edits the binary manifest. `arm_patch.py` patches the native lib.
-- `src/com/croodsoffline/` is the Java fake Rovio server (`LocalServer`), app hook (`Boot`), save slots (`SaveSlots`), diagnostics (`Diag`).
-  Target Java 8 (`javac --release 8`), no lambdas, no newer APIs (it runs on Android through dx).
+- `smali/com/croodsoffline/` is the app's own Android code (server, save slots, title-screen slot boards, play log,
+  backups). It is assembled with `smali` into `classes2.dex`; there is no Java source for this version.
+- `patches/game.lua` holds all in-game fixes. `patches/tables.json` holds table changes applied after `economy.py`.
+- `tools/patch_gamescript.py` changes creature diets in the player's own game script at build time.
 - `patches/*.lua` run INSIDE the game engine (Lua 5.1 compiled by Rovio's Fusion engine).
 - `patches/economy.py` + `patches/balance.txt` hold all balance numbers. Tables are CSV; keep column counts and line endings unchanged.
 - `patches/splash_wrapper.lua` replaces the launch-page script; the original is shipped beside it as `LoginScreen_orig.lua`.
@@ -21,7 +23,7 @@ It is unofficial, non-commercial preservation tooling. Read README.md and DISCLA
 ## Lua patch rules (these caused real crashes before)
 - Bare globals are NOT reliable inside patches. Use `_G.name`, or `rawget(env, name) or _G[name]`. Never use `select`, `error`, `ipairs`, `type` etc. as bare names; localize them from `_G`.
 - Patches must be idempotent (guard with a flag on the class table) and wrapped in `pcall`.
-- Only base/table/string/math libraries exist: no `io`, no `os`.
+- Do not rely on `io` or `os`; if `os.time` is used, wrap it in `pcall`.
 - Never call the save channel (`Sync.saveAsync`) from the launch page except for an explicit user action.
 
 ## Balance rules
@@ -30,5 +32,5 @@ It is unofficial, non-commercial preservation tooling. Read README.md and DISCLA
 - After any change to `economy.py`, regenerate and check that each CSV keeps the same number of rows and columns.
 
 ## Style
-- Python 3, standard library plus `cryptography` only. Keep comments short and factual.
+- Python 3, standard library plus `cryptography` and `py7zr` only. Keep comments short and factual.
 - Write all code, comments, commit messages and documentation in English.

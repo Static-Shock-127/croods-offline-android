@@ -5,9 +5,7 @@
 |---|---|
 | `MISSING ...` from `check_env.sh` | Install that tool (see SETUP.md) |
 | `this is not The Croods 1.3.1 APK ...` | The APK is not the 1.3.1 file the script was written for. Use the exact file (SHA-256 in README) |
-| `javac: error` about `android.jar` | Install the API 23 jar or fix its path in `compile_java()` |
-| `dalvik-exchange: command not found` | Install `dalvik-exchange` (or point the script at `dx`/`d8`) |
-| Port check assertion | `PORT` in `build_phone.py` must match `LocalServer.java` (18734) |
+| Port check assertion | `PORT` in `build_phone.py` must match `smali/.../LocalServer.smali` (18734) |
 | "Picked up JAVA_TOOL_OPTIONS" lines | Harmless; run with `JAVA_TOOL_OPTIONS= _JAVA_OPTIONS=` to hide them |
 
 ## Install
@@ -29,4 +27,3 @@
 ## Developing without a phone
 The author's sandbox cannot run the game; every game-behaviour change must be tested on a device. Static checks you can run:
 `python3 -m py_compile build_phone.py`, `luac5.1 -p patches/*.lua`, `python3 test/test_arm_patch.py <orig.apk>` (needs `unicorn`),
-`python3 test/difftest.py <built.apk> <croods-revival>`.

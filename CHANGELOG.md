@@ -2,6 +2,24 @@
 
 Each entry is an installable build; `versionCode` rises with every one.
 
+## v62 (1471)
+Fixes
+- Reaching level 31 ("maximum level") could wipe the village. Level 30 is now the last level.
+- The game keeps backups of saves, including when a much smaller save would replace a bigger one.
+- Crash when upgrading the Cave storage past its last picture.
+- Chest icon stuck over Gran and Ugga; Ugga's finished quests can be claimed by tapping her.
+- "Feed a creature" quests count feeding at the home.
+- Decorations: every creature has three favourites (cheapest first), boosts work, larger reach (6 tiles, 8 for big ones).
+- Clean and play boosts light up and last about two hours.
+
+Balance and screens
+- Diets: bird, Crocopup and whale eat leaves; Zeaver eats fish. Traps upgrade with the creature's food, much cheaper.
+- Bearowl eats 15 berries. Illustrated guide. Polished save-slot boards on the title screen.
+- Includes the earlier builds after v21 (title-screen slots, play log export, play and tap fixes).
+
+Build
+- The app code is now `smali/` (needs `smali`); Java, `javac` and `dalvik-exchange` are no longer used. Needs `py7zr`.
+
 ## v21 (1420) economy overhaul
 - New price ladder for homes, traps, caves; no build/upgrade/trap longer than 12 h.
 - Food chain rebalanced so every home returns more value than it eats; material values unified (Sticks 54 -> 12).

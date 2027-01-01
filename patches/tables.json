@@ -1,0 +1,1629 @@
+{
+ "achievements.csv": {
+  "rows": {
+   "1": {
+    "key": "Happy Animal",
+    "set": {
+     "level": "1"
+    }
+   },
+   "10": {
+    "key": "Five Sticks",
+    "set": {
+     "level": "1"
+    }
+   },
+   "11": {
+    "key": "Exterior Designer",
+    "set": {
+     "level": "1"
+    }
+   },
+   "12": {
+    "key": "Got my mind on money",
+    "set": {
+     "level": "1"
+    }
+   },
+   "13": {
+    "key": "Rocking it Ten",
+    "set": {
+     "level": "1"
+    }
+   },
+   "14": {
+    "key": "Grumpy Collector",
+    "set": {
+     "level": "1"
+    }
+   },
+   "15": {
+    "key": "Expert Cleaning",
+    "set": {
+     "level": "1"
+    }
+   },
+   "16": {
+    "key": "I'm getting rich",
+    "set": {
+     "level": "1"
+    }
+   },
+   "17": {
+    "key": "Happy Zoo",
+    "set": {
+     "level": "1"
+    }
+   },
+   "18": {
+    "key": "Ugga's Dream",
+    "set": {
+     "level": "1"
+    }
+   },
+   "2": {
+    "key": "Fully Stocked",
+    "set": {
+     "level": "1"
+    }
+   },
+   "3": {
+    "key": "Trapped!",
+    "set": {
+     "level": "1"
+    }
+   },
+   "4": {
+    "key": "Trapmaster",
+    "set": {
+     "level": "1"
+    }
+   },
+   "5": {
+    "key": "Hoarder",
+    "set": {
+     "level": "1"
+    }
+   },
+   "6": {
+    "key": "Lots of Creatures",
+    "set": {
+     "level": "1"
+    }
+   },
+   "7": {
+    "key": "Crood Up!",
+    "set": {
+     "level": "1"
+    }
+   },
+   "8": {
+    "key": "Cleanup Process",
+    "set": {
+     "level": "1"
+    }
+   },
+   "9": {
+    "key": "Bunch of Creatures",
+    "set": {
+     "level": "1"
+    }
+   }
+  }
+ },
+ "cave.csv": {
+  "rows": {
+   "1": {
+    "key": "CaveLevel1",
+    "set": {
+     "RewardXP": "60",
+     "UpgradeCostCoins": "300",
+     "UpgradeCostRovio": "4"
+    }
+   },
+   "2": {
+    "key": "CaveLevel2",
+    "set": {
+     "RewardXP": "120",
+     "UpgradeCostCoins": "800",
+     "UpgradeCostRovio": "6"
+    }
+   },
+   "3": {
+    "key": "CaveLevel3",
+    "set": {
+     "RewardXP": "180",
+     "UpgradeCostCoins": "1800",
+     "UpgradeCostRovio": "9"
+    }
+   },
+   "4": {
+    "key": "CaveLevel4",
+    "set": {
+     "RewardXP": "240",
+     "UpgradeCostCoins": "3500",
+     "UpgradeCostRovio": "12"
+    }
+   },
+   "5": {
+    "key": "CaveLevel5",
+    "set": {
+     "RewardXP": "300",
+     "UpgradeCostCoins": "6000",
+     "UpgradeCostRovio": "15"
+    }
+   },
+   "6": {
+    "key": "CaveLevel6",
+    "set": {
+     "RewardXP": "360",
+     "UpgradeCostCoins": "9000",
+     "UpgradeCostRovio": "20"
+    }
+   }
+  }
+ },
+ "costcurve.csv": {
+  "rows": {
+   "2": {
+    "key": "600",
+    "set": {
+     "cost": "2"
+    }
+   },
+   "3": {
+    "key": "3600",
+    "set": {
+     "cost": "5"
+    }
+   },
+   "4": {
+    "key": "14400",
+    "set": {
+     "cost": "12"
+    }
+   },
+   "5": {
+    "key": "43200",
+    "set": {
+     "cost": "25"
+    }
+   },
+   "6": {
+    "key": "86400",
+    "set": {
+     "cost": "40"
+    }
+   }
+  }
+ },
+ "creatureLevelUp.csv": {
+  "header": [
+   "Creature",
+   "feedCurrency",
+   "feedingSessions",
+   "eatingTime",
+   "productionTimeDecrease",
+   "feedPerSession1",
+   "creaturelevelupXP1",
+   "feedPerSession2",
+   "creaturelevelupXP2",
+   "feedPerSession3",
+   "creaturelevelupXP3",
+   "feedPerSession4",
+   "creaturelevelupXP4",
+   "feedPerSession5",
+   "creaturelevelupXP5",
+   "feedPerSession6",
+   "creaturelevelupXP6",
+   "favorableDecoration1",
+   "decorationBoost1",
+   "favorableDecoration2",
+   "decorationBoost2",
+   "favorableDecoration3",
+   "decorationBoost3",
+   "dirtinessIncreaseRatio",
+   "boredomIncreaseRatio",
+   "playBoosts1",
+   "playBoosts2",
+   "cleanBoosts1",
+   "cleanBoosts2",
+   "miniPlayCap",
+   "boredomeResource"
+  ],
+  "rows": {
+   "1": {
+    "key": "Molerbear",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration1": "ROCK_DECORATION_01",
+     "favorableDecoration3": "MOLARBEAR_TOTEM_01",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   },
+   "10": {
+    "key": "Zeaver",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration2": "MEDIUM_POND_01",
+     "favorableDecoration3": "ZEAVER_TOTEM_01",
+     "feedCurrency": "Fish",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   },
+   "11": {
+    "key": "Liyote",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration2": "PURCHASE_TAILS_01",
+     "favorableDecoration3": "LIYOTE_TOTEM_01",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   },
+   "12": {
+    "key": "WalkingWhale",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration2": "PURCHASE_DUCKPOND_01",
+     "favorableDecoration3": "LANDWHALE_TOTEM_01",
+     "feedCurrency": "Leaves",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   },
+   "2": {
+    "key": "Girelephant",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration2": "PURCHASE_TUSKS_01",
+     "favorableDecoration3": "GIRELEPHANT_TOTEM_01",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   },
+   "3": {
+    "key": "BunnyBeast",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration1": "WOODEN_LOG_01",
+     "favorableDecoration3": "BUNNYBEAST_TOTEM_01",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   },
+   "4": {
+    "key": "Crocopup",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration2": "PURCHASE_BONES_01",
+     "favorableDecoration3": "CROCOPUP_TOTEM_01",
+     "feedCurrency": "Leaves",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   },
+   "5": {
+    "key": "Ramu",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration2": "PURCHASE_BONES_02",
+     "favorableDecoration3": "RAMU_TOTEM_01",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   },
+   "6": {
+    "key": "Albatroceros",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration2": "PURCHASE_EGG_01",
+     "favorableDecoration3": "ALBATROCEROS_TOTEM_01",
+     "feedCurrency": "Leaves",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   },
+   "7": {
+    "key": "Bearowl",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration2": "PURCHASE_MEAT_01",
+     "favorableDecoration3": "BEAROWL_TOTEM_01",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   },
+   "8": {
+    "key": "Sharkodile",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration2": "PURCHASE_FISHBONES_01",
+     "favorableDecoration3": "SHARKODILE_TOTEM_01",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   },
+   "9": {
+    "key": "FishCat",
+    "set": {
+     "boredomIncreaseRatio": "0.004",
+     "cleanBoosts1": "0",
+     "cleanBoosts2": "0.05",
+     "dirtinessIncreaseRatio": "0.004",
+     "favorableDecoration1": "PURCHASE_PUDDLE_01",
+     "favorableDecoration3": "FISHCAT_TOTEM_01",
+     "playBoosts1": "0",
+     "playBoosts2": "0.05"
+    }
+   }
+  }
+ },
+ "dailyBonus.csv": {
+  "rows": {
+   "10": {
+    "key": "Week_10;Coins;825;Berries;200;Carrots;200;Stones;150;Rovios;40;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Week_10;Coins;825;Berries;200;Carrots;200;Stones;150;Rovios;40;Rovios;5"
+    }
+   },
+   "12": {
+    "key": "Cycle_2;Coins;225;Berries;40;Carrots;40;Stones;30;Rovios;8;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Cycle_2;Coins;225;Berries;40;Carrots;40;Stones;30;Rovios;8;Rovios;5"
+    }
+   },
+   "13": {
+    "key": "Cycle_3;Coins;300;Berries;60;Carrots;60;Stones;45;Rovios;12;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Cycle_3;Coins;300;Berries;60;Carrots;60;Stones;45;Rovios;12;Rovios;5"
+    }
+   },
+   "14": {
+    "key": "Cycle_4;Coins;375;Berries;80;Carrots;80;Stones;60;Rovios;16;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Cycle_4;Coins;375;Berries;80;Carrots;80;Stones;60;Rovios;16;Rovios;5"
+    }
+   },
+   "15": {
+    "key": "Cycle_5;Coins;450;Berries;100;Carrots;100;Stones;75;Rovios;20;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Cycle_5;Coins;450;Berries;100;Carrots;100;Stones;75;Rovios;20;Rovios;5"
+    }
+   },
+   "16": {
+    "key": "Cycle_6;Coins;525;Berries;120;Carrots;120;Stones;90;Rovios;24;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Cycle_6;Coins;525;Berries;120;Carrots;120;Stones;90;Rovios;24;Rovios;5"
+    }
+   },
+   "17": {
+    "key": "Cycle_7;Coins;600;Berries;140;Carrots;140;Stones;105;Rovios;28;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Cycle_7;Coins;600;Berries;140;Carrots;140;Stones;105;Rovios;28;Rovios;5"
+    }
+   },
+   "18": {
+    "key": "Cycle_8;Coins;675;Berries;160;Carrots;160;Stones;120;Rovios;32;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Cycle_8;Coins;675;Berries;160;Carrots;160;Stones;120;Rovios;32;Rovios;5"
+    }
+   },
+   "19": {
+    "key": "Cycle_9;Coins;750;Berries;180;Carrots;180;Stones;135;Rovios;36;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Cycle_9;Coins;750;Berries;180;Carrots;180;Stones;135;Rovios;36;Rovios;5"
+    }
+   },
+   "2": {
+    "key": "Week_2;Coins;225;Berries;40;Carrots;40;Stones;30;Rovios;8;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Week_2;Coins;225;Berries;40;Carrots;40;Stones;30;Rovios;8;Rovios;5"
+    }
+   },
+   "20": {
+    "key": "Cycle_10;Coins;825;Berries;200;Carrots;200;Stones;150;Rovios;40;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Cycle_10;Coins;825;Berries;200;Carrots;200;Stones;150;Rovios;40;Rovios;5"
+    }
+   },
+   "3": {
+    "key": "Week_3;Coins;300;Berries;60;Carrots;60;Stones;45;Rovios;12;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Week_3;Coins;300;Berries;60;Carrots;60;Stones;45;Rovios;12;Rovios;5"
+    }
+   },
+   "4": {
+    "key": "Week_4;Coins;375;Berries;80;Carrots;80;Stones;60;Rovios;16;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Week_4;Coins;375;Berries;80;Carrots;80;Stones;60;Rovios;16;Rovios;5"
+    }
+   },
+   "5": {
+    "key": "Week_5;Coins;450;Berries;100;Carrots;100;Stones;75;Rovios;20;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Week_5;Coins;450;Berries;100;Carrots;100;Stones;75;Rovios;20;Rovios;5"
+    }
+   },
+   "6": {
+    "key": "Week_6;Coins;525;Berries;120;Carrots;120;Stones;90;Rovios;24;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Week_6;Coins;525;Berries;120;Carrots;120;Stones;90;Rovios;24;Rovios;5"
+    }
+   },
+   "7": {
+    "key": "Week_7;Coins;600;Berries;140;Carrots;140;Stones;105;Rovios;28;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Week_7;Coins;600;Berries;140;Carrots;140;Stones;105;Rovios;28;Rovios;5"
+    }
+   },
+   "8": {
+    "key": "Week_8;Coins;675;Berries;160;Carrots;160;Stones;120;Rovios;32;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Week_8;Coins;675;Berries;160;Carrots;160;Stones;120;Rovios;32;Rovios;5"
+    }
+   },
+   "9": {
+    "key": "Week_9;Coins;750;Berries;180;Carrots;180;Stones;135;Rovios;36;Rovios;5",
+    "set": {
+     "Weeks;Day_1_reward;Day_1_amount;Day_2_reward;Day_2_amount;Day_3_reward;Day_3_amount;Day_4_reward;Day_4_amount;Day_5_reward;Day_5_amount;Egg_cost_type;Egg_cost_amount": "Week_9;Coins;750;Berries;180;Carrots;180;Stones;135;Rovios;36;Rovios;5"
+    }
+   }
+  }
+ },
+ "decos.csv": {
+  "rows": {
+   "1": {
+    "key": "ROCK_DECORATION_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "10": {
+    "key": "PURCHASE_BONES_02",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "11": {
+    "key": "PURCHASE_FISHBONES_01",
+    "set": {
+     "decorationNearbyRadius": "6"
+    }
+   },
+   "12": {
+    "key": "PURCHASE_FLAGPOLE_01",
+    "set": {
+     "decorationNearbyRadius": "6"
+    }
+   },
+   "13": {
+    "key": "PURCHASE_MEAT_01",
+    "set": {
+     "decorationNearbyRadius": "6"
+    }
+   },
+   "14": {
+    "key": "PURCHASE_EGG_01",
+    "set": {
+     "decorationNearbyRadius": "6"
+    }
+   },
+   "15": {
+    "key": "PURCHASE_TAILS_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "16": {
+    "key": "PURCHASE_TUSKS_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "17": {
+    "key": "PURCHASE_KRISPY_01",
+    "set": {
+     "decorationNearbyRadius": "6"
+    }
+   },
+   "18": {
+    "key": "MEDIUM_POND_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "19": {
+    "key": "PURCHASE_DUCKPOND_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "2": {
+    "key": "WOODEN_LOG_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "20": {
+    "key": "PURCHASE_DREAMCATCHER_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "21": {
+    "key": "ALBATROCEROS_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "22": {
+    "key": "BEAROWL_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "23": {
+    "key": "BUNNYBEAST_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "24": {
+    "key": "CROCOPUP_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "25": {
+    "key": "FISHCAT_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "26": {
+    "key": "GIRELEPHANT_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "27": {
+    "key": "LANDWHALE_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "28": {
+    "key": "LIYOTE_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "29": {
+    "key": "MOLARBEAR_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "3": {
+    "key": "PURCHASE_WOODEN_FENCE_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "30": {
+    "key": "RAMU_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "31": {
+    "key": "SHARKODILE_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "32": {
+    "key": "ZEAVER_TOTEM_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "33": {
+    "key": "dynamic_group_02",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "34": {
+    "key": "dynamic_group_03",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "35": {
+    "key": "dynamic_group_04",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "36": {
+    "key": "dynamic_group_05",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "37": {
+    "key": "dynamic_group_06",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "38": {
+    "key": "dynamic_group_07",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "39": {
+    "key": "dynamic_group_08",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "4": {
+    "key": "PURCHASE_WOODEN_POLE_01",
+    "set": {
+     "decorationNearbyRadius": "6"
+    }
+   },
+   "5": {
+    "key": "PURCHASE_BOULDER_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "6": {
+    "key": "PURCHASE_PUDDLE_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "7": {
+    "key": "STONE_WALL_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   },
+   "8": {
+    "key": "SKULL_01",
+    "set": {
+     "decorationNearbyRadius": "6"
+    }
+   },
+   "9": {
+    "key": "PURCHASE_BONES_01",
+    "set": {
+     "decorationNearbyRadius": "8"
+    }
+   }
+  }
+ },
+ "factory.csv": {
+  "rows": {
+   "1": {
+    "key": "BERRY_BUSH",
+    "set": {
+     "level2_itemCost_1": "1100",
+     "level3_itemCost_1": "3000",
+     "level4_itemCost_1": "9000",
+     "outputAmount": "30",
+     "outputAmount2": "52",
+     "outputAmount3": "90",
+     "outputAmount4": "140"
+    }
+   },
+   "2": {
+    "key": "BERRY_BUSH_2",
+    "set": {
+     "level2_itemCost_1": "1100",
+     "level3_itemCost_1": "3000",
+     "level4_itemCost_1": "9000",
+     "outputAmount": "30",
+     "outputAmount2": "52",
+     "outputAmount3": "90",
+     "outputAmount4": "140"
+    }
+   }
+  }
+ },
+ "habitats.csv": {
+  "rows": {
+   "1": {
+    "key": "HABITAT_MOLERBEAR",
+    "set": {
+     "itemCost_1": "45",
+     "level1_feedAmount": "4",
+     "level2_feedAmount": "4",
+     "level2_itemCost_1": "65",
+     "level3_feedAmount": "4",
+     "level3_itemCost_1": "130"
+    }
+   },
+   "10": {
+    "key": "HABITAT_ZEAVER",
+    "set": {
+     "itemCost_1": "1550",
+     "level1_feedAmount": "2",
+     "level2_feedAmount": "2",
+     "level2_itemCost_1": "2150",
+     "level3_feedAmount": "2",
+     "level3_itemCost_1": "4350",
+     "removePrice": "160"
+    }
+   },
+   "11": {
+    "key": "HABITAT_LIYOTE",
+    "set": {
+     "itemCost_1": "2250",
+     "level2_itemCost_1": "3150",
+     "level3_itemCost_1": "6300",
+     "removePrice": "220"
+    }
+   },
+   "12": {
+    "key": "HABITAT_WALKING_WHALE",
+    "set": {
+     "itemCost_1": "3350",
+     "level1_feedAmount": "3",
+     "level1_productionCap": "360",
+     "level1_productionPerCycle": "36",
+     "level2_feedAmount": "3",
+     "level2_itemCost_1": "4700",
+     "level2_productionCap": "720",
+     "level2_productionPerCycle": "45",
+     "level3_feedAmount": "3",
+     "level3_itemCost_1": "9400",
+     "level3_productionCap": "1296",
+     "level3_productionPerCycle": "54",
+     "removePrice": "340"
+    }
+   },
+   "2": {
+    "key": "HABITAT_GIRELEPHANT",
+    "set": {
+     "itemCost_1": "65",
+     "level2_itemCost_1": "90",
+     "level3_itemCost_1": "180",
+     "removePrice": "10"
+    }
+   },
+   "3": {
+    "key": "HABITAT_BUNNY_BEAST",
+    "set": {
+     "itemCost_1": "100",
+     "level2_itemCost_1": "140",
+     "level3_itemCost_1": "280",
+     "removePrice": "10"
+    }
+   },
+   "4": {
+    "key": "HABITAT_CROCOPUP",
+    "set": {
+     "itemCost_1": "150",
+     "level2_itemCost_1": "210",
+     "level3_itemCost_1": "420",
+     "removePrice": "15"
+    }
+   },
+   "5": {
+    "key": "HABITAT_RAMU",
+    "set": {
+     "itemCost_1": "220",
+     "level2_itemCost_1": "310",
+     "level3_itemCost_1": "620",
+     "removePrice": "20"
+    }
+   },
+   "6": {
+    "key": "HABITAT_ALBATROCEROS",
+    "set": {
+     "itemCost_1": "320",
+     "level1_feedAmount": "6",
+     "level2_feedAmount": "6",
+     "level2_itemCost_1": "450",
+     "level3_feedAmount": "6",
+     "level3_itemCost_1": "900",
+     "removePrice": "30"
+    }
+   },
+   "7": {
+    "key": "HABITAT_BEAROWL",
+    "set": {
+     "level1_feedAmount": "15",
+     "level1_productionCap": "240",
+     "level1_productionPerCycle": "24",
+     "level2_feedAmount": "15",
+     "level2_productionCap": "480",
+     "level2_productionPerCycle": "30",
+     "level3_feedAmount": "15",
+     "level3_productionCap": "864",
+     "level3_productionPerCycle": "36"
+    }
+   },
+   "8": {
+    "key": "HABITAT_SHARKODILE",
+    "set": {
+     "itemCost_1": "700",
+     "level2_itemCost_1": "980",
+     "level3_itemCost_1": "1950",
+     "removePrice": "70"
+    }
+   },
+   "9": {
+    "key": "HABITAT_FISHCAT",
+    "set": {
+     "itemCost_1": "1050",
+     "level2_itemCost_1": "1450",
+     "level3_itemCost_1": "2950",
+     "removePrice": "100"
+    }
+   }
+  }
+ },
+ "miscValues.csv": {
+  "rows": {
+   "20": {
+    "key": "THUNK_REWARD_ROVIOS",
+    "set": {
+     "value": "2"
+    }
+   },
+   "21": {
+    "key": "THUNK_RESPAWN_TIME_MIN",
+    "set": {
+     "value": "10800"
+    }
+   },
+   "22": {
+    "key": "THUNK_RESPAWN_TIME_MAX",
+    "set": {
+     "value": "21600"
+    }
+   }
+  }
+ },
+ "quests.csv": {
+  "rows": {
+   "1": {
+    "key": "Molerbear_1",
+    "set": {
+     "rewardQuantity_1": "30"
+    }
+   },
+   "10": {
+    "key": "Girelephant_5",
+    "set": {
+     "rewardQuantity_1": "45"
+    }
+   },
+   "11": {
+    "key": "BunnyBeast_1",
+    "set": {
+     "rewardQuantity_1": "70"
+    }
+   },
+   "12": {
+    "key": "BunnyBeast_2",
+    "set": {
+     "rewardQuantity_1": "70"
+    }
+   },
+   "13": {
+    "key": "BunnyBeast_3",
+    "set": {
+     "rewardQuantity_1": "70"
+    }
+   },
+   "14": {
+    "key": "BunnyBeast_4",
+    "set": {
+     "cameraTarget": "BunnyBeast",
+     "rewardQuantity_1": "70"
+    }
+   },
+   "15": {
+    "key": "BunnyBeast_5",
+    "set": {
+     "rewardQuantity_1": "70"
+    }
+   },
+   "16": {
+    "key": "Crocopup_1",
+    "set": {
+     "rewardQuantity_1": "100"
+    }
+   },
+   "17": {
+    "key": "Crocopup_2",
+    "set": {
+     "rewardQuantity_1": "100"
+    }
+   },
+   "18": {
+    "key": "Crocopup_3",
+    "set": {
+     "rewardQuantity_1": "100"
+    }
+   },
+   "19": {
+    "key": "Crocopup_4",
+    "set": {
+     "cameraTarget": "Crocopup",
+     "rewardQuantity_1": "100"
+    }
+   },
+   "2": {
+    "key": "Molerbear_2",
+    "set": {
+     "rewardQuantity_1": "30"
+    }
+   },
+   "20": {
+    "key": "Crocopup_5",
+    "set": {
+     "rewardQuantity_1": "100"
+    }
+   },
+   "21": {
+    "key": "Ramu_1",
+    "set": {
+     "rewardQuantity_1": "150"
+    }
+   },
+   "22": {
+    "key": "Ramu_2",
+    "set": {
+     "rewardQuantity_1": "150"
+    }
+   },
+   "23": {
+    "key": "Ramu_3",
+    "set": {
+     "rewardQuantity_1": "150"
+    }
+   },
+   "24": {
+    "key": "Ramu_4",
+    "set": {
+     "cameraTarget": "Ramu",
+     "rewardQuantity_1": "150"
+    }
+   },
+   "25": {
+    "key": "Ramu_5",
+    "set": {
+     "rewardQuantity_1": "150"
+    }
+   },
+   "26": {
+    "key": "Albatroceros_1",
+    "set": {
+     "rewardQuantity_1": "220"
+    }
+   },
+   "27": {
+    "key": "Albatroceros_2",
+    "set": {
+     "rewardQuantity_1": "220"
+    }
+   },
+   "28": {
+    "key": "Albatroceros_3",
+    "set": {
+     "rewardQuantity_1": "220"
+    }
+   },
+   "29": {
+    "key": "Albatroceros_4",
+    "set": {
+     "cameraTarget": "Albatroceros",
+     "rewardQuantity_1": "220"
+    }
+   },
+   "3": {
+    "key": "Molerbear_3",
+    "set": {
+     "rewardQuantity_1": "30"
+    }
+   },
+   "30": {
+    "key": "Albatroceros_5",
+    "set": {
+     "rewardQuantity_1": "220"
+    }
+   },
+   "31": {
+    "key": "Bearowl_1",
+    "set": {
+     "rewardQuantity_1": "330"
+    }
+   },
+   "32": {
+    "key": "Bearowl_2",
+    "set": {
+     "rewardQuantity_1": "330"
+    }
+   },
+   "33": {
+    "key": "Bearowl_3",
+    "set": {
+     "rewardQuantity_1": "330"
+    }
+   },
+   "34": {
+    "key": "Bearowl_4",
+    "set": {
+     "cameraTarget": "Bearowl",
+     "rewardQuantity_1": "330"
+    }
+   },
+   "35": {
+    "key": "Bearowl_5",
+    "set": {
+     "rewardQuantity_1": "330"
+    }
+   },
+   "36": {
+    "key": "Sharkodile_1",
+    "set": {
+     "rewardQuantity_1": "490"
+    }
+   },
+   "37": {
+    "key": "Sharkodile_2",
+    "set": {
+     "rewardQuantity_1": "490"
+    }
+   },
+   "38": {
+    "key": "Sharkodile_3",
+    "set": {
+     "rewardQuantity_1": "490"
+    }
+   },
+   "39": {
+    "key": "Sharkodile_4",
+    "set": {
+     "cameraTarget": "Sharkodile",
+     "rewardQuantity_1": "490"
+    }
+   },
+   "4": {
+    "key": "Molerbear_4",
+    "set": {
+     "cameraTarget": "Molerbear",
+     "rewardQuantity_1": "30"
+    }
+   },
+   "40": {
+    "key": "Sharkodile_5",
+    "set": {
+     "rewardQuantity_1": "490"
+    }
+   },
+   "41": {
+    "key": "FishCat_1",
+    "set": {
+     "rewardQuantity_1": "740"
+    }
+   },
+   "42": {
+    "key": "FishCat_2",
+    "set": {
+     "rewardQuantity_1": "740"
+    }
+   },
+   "43": {
+    "key": "FishCat_3",
+    "set": {
+     "rewardQuantity_1": "740"
+    }
+   },
+   "44": {
+    "key": "FishCat_4",
+    "set": {
+     "cameraTarget": "FishCat",
+     "rewardQuantity_1": "740"
+    }
+   },
+   "45": {
+    "key": "FishCat_5",
+    "set": {
+     "rewardQuantity_1": "740"
+    }
+   },
+   "46": {
+    "key": "Zeaver_1",
+    "set": {
+     "rewardQuantity_1": "1100"
+    }
+   },
+   "47": {
+    "key": "Zeaver_2",
+    "set": {
+     "rewardQuantity_1": "1100"
+    }
+   },
+   "48": {
+    "key": "Zeaver_3",
+    "set": {
+     "rewardQuantity_1": "1100"
+    }
+   },
+   "49": {
+    "key": "Zeaver_4",
+    "set": {
+     "cameraTarget": "Zeaver",
+     "rewardQuantity_1": "1100"
+    }
+   },
+   "5": {
+    "key": "Molerbear_5",
+    "set": {
+     "rewardQuantity_1": "30"
+    }
+   },
+   "50": {
+    "key": "Zeaver_5",
+    "set": {
+     "rewardQuantity_1": "1100"
+    }
+   },
+   "51": {
+    "key": "Liyote_1",
+    "set": {
+     "rewardQuantity_1": "1600"
+    }
+   },
+   "52": {
+    "key": "Liyote_2",
+    "set": {
+     "rewardQuantity_1": "1600"
+    }
+   },
+   "53": {
+    "key": "Liyote_3",
+    "set": {
+     "rewardQuantity_1": "1600"
+    }
+   },
+   "54": {
+    "key": "Liyote_4",
+    "set": {
+     "cameraTarget": "Liyote",
+     "rewardQuantity_1": "1600"
+    }
+   },
+   "55": {
+    "key": "Liyote_5",
+    "set": {
+     "rewardQuantity_1": "1600"
+    }
+   },
+   "56": {
+    "key": "WalkingWhale_1",
+    "set": {
+     "rewardQuantity_1": "2350"
+    }
+   },
+   "57": {
+    "key": "WalkingWhale_2",
+    "set": {
+     "rewardQuantity_1": "2350"
+    }
+   },
+   "58": {
+    "key": "WalkingWhale_3",
+    "set": {
+     "rewardQuantity_1": "2350"
+    }
+   },
+   "59": {
+    "key": "WalkingWhale_4",
+    "set": {
+     "cameraTarget": "WalkingWhale",
+     "rewardQuantity_1": "2350"
+    }
+   },
+   "6": {
+    "key": "Girelephant_1",
+    "set": {
+     "rewardQuantity_1": "45"
+    }
+   },
+   "60": {
+    "key": "WalkingWhale_5",
+    "set": {
+     "rewardQuantity_1": "2350"
+    }
+   },
+   "7": {
+    "key": "Girelephant_2",
+    "set": {
+     "rewardQuantity_1": "45"
+    }
+   },
+   "8": {
+    "key": "Girelephant_3",
+    "set": {
+     "rewardQuantity_1": "45"
+    }
+   },
+   "9": {
+    "key": "Girelephant_4",
+    "set": {
+     "cameraTarget": "Girelephant",
+     "rewardQuantity_1": "45"
+    }
+   }
+  }
+ },
+ "resourceconversiontable.csv": {
+  "rows": {
+   "1": {
+    "key": "Berries",
+    "set": {
+     "ConvertCoin": "3"
+    }
+   },
+   "10": {
+    "key": "Soup",
+    "set": {
+     "ConvertCoin": "200"
+    }
+   },
+   "11": {
+    "key": "Eggs",
+    "set": {
+     "ConvertCoin": "38"
+    }
+   },
+   "12": {
+    "key": "Fruit",
+    "set": {
+     "ConvertCoin": "100"
+    }
+   },
+   "2": {
+    "key": "Carrots",
+    "set": {
+     "ConvertCoin": "8"
+    }
+   },
+   "3": {
+    "key": "Stones",
+    "set": {
+     "ConvertCoin": "13"
+    }
+   },
+   "4": {
+    "key": "Leaves",
+    "set": {
+     "ConvertCoin": "15"
+    }
+   },
+   "5": {
+    "key": "Feathers",
+    "set": {
+     "ConvertCoin": "25"
+    }
+   },
+   "6": {
+    "key": "Sticks",
+    "set": {
+     "ConvertCoin": "30"
+    }
+   },
+   "7": {
+    "key": "Mud",
+    "set": {
+     "ConvertCoin": "63"
+    }
+   },
+   "8": {
+    "key": "Bones",
+    "set": {
+     "ConvertCoin": "23"
+    }
+   },
+   "9": {
+    "key": "Fish",
+    "set": {
+     "ConvertCoin": "50"
+    }
+   }
+  }
+ },
+ "traps.csv": {
+  "rows": {
+   "1": {
+    "key": "Trap_Molerbear",
+    "set": {
+     "itemCost_1": "30",
+     "resourceCount1Lvl1": "8",
+     "resourceCount1Lvl2": "15",
+     "resourceCount1Lvl3": "25"
+    }
+   },
+   "10": {
+    "key": "Trap_Zeaver",
+    "set": {
+     "itemCost_1": "1000",
+     "levelUpResource1": "Fish",
+     "resourceCount1Lvl1": "10",
+     "resourceCount1Lvl2": "19",
+     "resourceCount1Lvl3": "29"
+    }
+   },
+   "11": {
+    "key": "Trap_Liyote",
+    "set": {
+     "itemCost_1": "1400",
+     "resourceCount1Lvl1": "10",
+     "resourceCount1Lvl2": "20",
+     "resourceCount1Lvl3": "30"
+    }
+   },
+   "12": {
+    "key": "Trap_WalkingWhale",
+    "set": {
+     "itemCost_1": "1900",
+     "levelUpResource1": "Leaves",
+     "resourceCount1Lvl1": "10",
+     "resourceCount1Lvl2": "20",
+     "resourceCount1Lvl3": "30"
+    }
+   },
+   "2": {
+    "key": "Trap_Girelephant",
+    "set": {
+     "itemCost_1": "50",
+     "resourceCount1Lvl1": "8",
+     "resourceCount1Lvl2": "15",
+     "resourceCount1Lvl3": "25"
+    }
+   },
+   "3": {
+    "key": "Trap_Bunny_Beast",
+    "set": {
+     "itemCost_1": "80",
+     "resourceCount1Lvl1": "8",
+     "resourceCount1Lvl2": "16",
+     "resourceCount1Lvl3": "26"
+    }
+   },
+   "4": {
+    "key": "Trap_Crocopup",
+    "set": {
+     "itemCost_1": "120",
+     "levelUpResource1": "Leaves",
+     "resourceCount1Lvl1": "8",
+     "resourceCount1Lvl2": "16",
+     "resourceCount1Lvl3": "26"
+    }
+   },
+   "5": {
+    "key": "Trap_Ramu",
+    "set": {
+     "itemCost_1": "180",
+     "resourceCount1Lvl1": "9",
+     "resourceCount1Lvl2": "17",
+     "resourceCount1Lvl3": "27"
+    }
+   },
+   "6": {
+    "key": "Trap_Albatroceros",
+    "set": {
+     "itemCost_1": "260",
+     "levelUpResource1": "Leaves",
+     "resourceCount1Lvl1": "9",
+     "resourceCount1Lvl2": "17",
+     "resourceCount1Lvl3": "27"
+    }
+   },
+   "7": {
+    "key": "Trap_Bearowl",
+    "set": {
+     "itemCost_1": "370",
+     "resourceCount1Lvl1": "9",
+     "resourceCount1Lvl2": "18",
+     "resourceCount1Lvl3": "28"
+    }
+   },
+   "8": {
+    "key": "Trap_Sharkodile",
+    "set": {
+     "itemCost_1": "520",
+     "resourceCount1Lvl1": "9",
+     "resourceCount1Lvl2": "18",
+     "resourceCount1Lvl3": "28"
+    }
+   },
+   "9": {
+    "key": "Trap_FishCat",
+    "set": {
+     "itemCost_1": "720",
+     "resourceCount1Lvl1": "10",
+     "resourceCount1Lvl2": "19",
+     "resourceCount1Lvl3": "29"
+    }
+   }
+  }
+ },
+ "xp.csv": {
+  "rows": {
+   "1": {
+    "key": "LEVEL_1",
+    "set": {
+     "Points": "30"
+    }
+   },
+   "12": {
+    "key": "LEVEL_12",
+    "set": {
+     "Points": "4200"
+    }
+   },
+   "13": {
+    "key": "LEVEL_13",
+    "set": {
+     "Points": "5175"
+    }
+   },
+   "14": {
+    "key": "LEVEL_14",
+    "set": {
+     "Points": "6225"
+    }
+   },
+   "15": {
+    "key": "LEVEL_15",
+    "set": {
+     "Points": "7350"
+    }
+   },
+   "16": {
+    "key": "LEVEL_16",
+    "set": {
+     "Points": "8550"
+    }
+   },
+   "17": {
+    "key": "LEVEL_17",
+    "set": {
+     "Points": "9825"
+    }
+   },
+   "18": {
+    "key": "LEVEL_18",
+    "set": {
+     "Points": "11175"
+    }
+   },
+   "19": {
+    "key": "LEVEL_19",
+    "set": {
+     "Points": "12600"
+    }
+   },
+   "2": {
+    "key": "LEVEL_2",
+    "set": {
+     "Points": "100"
+    }
+   },
+   "20": {
+    "key": "LEVEL_20",
+    "set": {
+     "Points": "14100"
+    }
+   },
+   "21": {
+    "key": "LEVEL_21",
+    "set": {
+     "Points": "15675"
+    }
+   },
+   "22": {
+    "key": "LEVEL_22",
+    "set": {
+     "Points": "17325"
+    }
+   },
+   "23": {
+    "key": "LEVEL_23",
+    "set": {
+     "Points": "19050"
+    }
+   },
+   "24": {
+    "key": "LEVEL_24",
+    "set": {
+     "Points": "20850"
+    }
+   },
+   "25": {
+    "key": "LEVEL_25",
+    "set": {
+     "Points": "22725"
+    }
+   },
+   "26": {
+    "key": "LEVEL_26",
+    "set": {
+     "Points": "24675"
+    }
+   },
+   "27": {
+    "key": "LEVEL_27",
+    "set": {
+     "Points": "26700"
+    }
+   },
+   "28": {
+    "key": "LEVEL_28",
+    "set": {
+     "Points": "28800"
+    }
+   },
+   "29": {
+    "key": "LEVEL_29",
+    "set": {
+     "Points": "30975"
+    }
+   },
+   "30": {
+    "key": "LEVEL_30",
+    "set": {
+     "Points": "99999999"
+    }
+   }
+  }
+ }
+}

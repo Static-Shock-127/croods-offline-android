@@ -9,11 +9,11 @@ game talk to a tiny server **inside the app itself** instead.
 | Build script | `build_phone.py` | Takes the original APK and produces the patched, aligned, signed APK |
 | Manifest patch | `axml_patch.py` | Edits the binary `AndroidManifest.xml` (target SDK 24, our Application class, `android.max_aspect` for full screen, versionCode) |
 | Native patch | `arm_patch.py` | ARM version of a crash guard in `libCroods.so` (`GameLua::update`): logs Lua errors instead of aborting |
-| App hook | `src/.../Boot.java` | `Application` subclass: starts the server before the game, installs the guards |
-| Server | `src/.../LocalServer.java` | Java port of the fake Rovio server on `127.0.0.1:18734`; serves routes, data tables, the `IAP` script, saves |
-| Save slots | `src/.../SaveSlots.java` | 3 save folders; slot 1 = `offline_saves`, 2 and 3 = `offline_saves_s2` / `_s3` |
-| Diagnostics | `src/.../Diag.java` | Writes the report to Downloads after an abnormal exit |
-| Crash guards | `MainGuard.java`, `Cutout.java` | Swallows harmless main-thread permission errors; full-screen over notches |
+| App hook | `smali/.../Boot.smali` | `Application` subclass: starts the server before the game, installs the guards |
+| Server | `smali/.../LocalServer.smali` | Port of the fake Rovio server on `127.0.0.1:18734`; serves routes, data tables, the `IAP` script, saves |
+| Save slots | `smali/.../SaveSlots.smali` | 3 save folders; slot 1 = `offline_saves`, 2 and 3 = `offline_saves_s2` / `_s3` |
+| Diagnostics | `smali/.../Diag.smali` | Writes the report to Downloads after an abnormal exit |
+| Crash guards | `MainGuard.smali`, `Cutout.smali` | Swallows harmless main-thread permission errors; full-screen over notches |
 | Lua patches | `patches/*.lua` | Run inside the game engine (see below) |
 | Economy | `patches/economy.py`, `patches/rebalance.py`, `patches/balance.txt` | Rewrite the CSV data tables at build time |
 | Script packer | `tools/pack_script.py` | Wraps a plain Lua file the way the game stores scripts (7z + AES) |
@@ -37,7 +37,7 @@ Inside patches:
 - Patches must be idempotent (flag on the class table) and wrapped in `pcall`.
 
 ## Save slots
-- Settings has a "Save slots" popup (`patches/slots_menu.lua`). Switching uploads the running save with a command in the save
+- Settings has a "Save slots" popup (`patches/game.lua`). Switching uploads the running save with a command in the save
   "hash" field (`croods-cmd:switch:N` or `croods-cmd:new:N`), then uses the game's own sign-out / sign-in path to reload
   without restarting the app.
 - The server applies the command on the **next load** (`GET /storage/state`), so everything uploaded before goes to the old slot.
@@ -50,3 +50,6 @@ Inside patches:
 
 ## What gets copied from the original APK
 Everything except `META-INF/` (old signature) and `lib/x86/`. Nothing from the original APK is stored in this repository.
+
+## Changes after v21
+Table changes: `patches/tables.json`. Creature diets inside the game script: `tools/patch_gamescript.py`. App code: `smali/`.

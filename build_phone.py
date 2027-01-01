@@ -28,6 +28,8 @@ import arm_patch
 from axml_patch import patch_manifest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
 import pack_script
+import overlay
+import patch_gamescript
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ORIG_SHA256 = '2f754150addfb7c7d900c6dcdb3f0849c95f60b980f1863b5c35ded9b0653801'
@@ -37,7 +39,7 @@ OLD_BASE = 'http://10.0.2.2:8000'                 # host used inside croods-revi
 NEW_BASE = NEW_URL.decode()
 APP_CLASS = 'com.croodsoffline.Boot'
 OLD_TARGET, NEW_TARGET = 14, 24
-NEW_VCODE = 1420
+NEW_VCODE = 1471
 SPLASH_SCRIPT = 'assets/data/scripts/UI/LoginScreen.lua'
 ARM_LIB = 'lib/armeabi-v7a/libCroods.so'
 FIXED_DATE = (2026, 12, 18, 0, 0, 0)
@@ -52,9 +54,8 @@ def run(cmd, **kw):
 
 
 def check_port_matches_java():
-    src = open(os.path.join(HERE, 'src/com/croodsoffline/LocalServer.java')).read()
-    m = re.search(r'PORT\s*=\s*(\d+)\s*;', src)
-    assert m and int(m.group(1)) == PORT, 'PORT in LocalServer.java does not match build_phone.py'
+    src = open(os.path.join(HERE, 'smali/com/croodsoffline/LocalServer.smali')).read()
+    assert '127.0.0.1:%d' % PORT in src or hex(PORT) in src, 'PORT in build_phone.py does not match the server'
 
 
 def patch_lib(data):
@@ -99,27 +100,25 @@ def build_offline_assets(repo):
     new_e = economy.apply({n: out['assets/offline/files/' + n] for n in etabs})
     for n in etabs:
         out['assets/offline/files/' + n] = new_e[n]
-    news = open(os.path.join(here, 'patches', 'slots_menu.lua'), 'rb').read()   # (daily news removed)
-    quest_fix = open(os.path.join(here, 'patches', 'quest_fix.lua'), 'rb').read()
-    gemfix = open(os.path.join(here, 'patches', 'gemfix_once.lua'), 'rb').read()
+    # later balance and diet changes, on top of the generated tables
+    later = overlay.apply_tables({n: out['assets/offline/files/' + n] for n in os.listdir(adir) if n.endswith('.csv')},
+                                 os.path.join(here, 'patches', 'tables.json'))
+    for n, data in later.items():
+        out['assets/offline/files/' + n] = data
+    game = open(os.path.join(here, 'patches', 'game.lua'), 'rb').read()   # every in-game fix and screen
     trace = b''
     if os.environ.get('TRACE'):  # debug: Lua errors carry the chain of calls that led to them
         trace = open(os.path.join(repo, 'tools', 'lua_trace.lua'), 'rb').read()
     base_iap = out['assets/offline/files/IAP']
-    out['assets/offline/files/IAP'] = base_iap + quest_fix + news + trace
-    out['assets/offline/once/IAP'] = base_iap + quest_fix + news + gemfix + trace
+    out['assets/offline/files/IAP'] = base_iap + game + trace
+    out['assets/offline/once/IAP'] = base_iap + game + trace
     return out
 
 
-def compile_java(workdir):
-    classes = os.path.join(workdir, 'classes')
-    shutil.rmtree(classes, ignore_errors=True)
-    os.makedirs(classes)
-    srcs = [os.path.join(HERE, 'src/com/croodsoffline', f) for f in ('LocalServer.java', 'Boot.java', 'Diag.java', 'MainGuard.java', 'Cutout.java', 'SaveSlots.java')]
-    run(['javac', '--release', '8', '-Xlint:-options', '-cp',
-         '/usr/lib/android-sdk/platforms/android-23/android.jar', '-d', classes] + srcs)
+def assemble_java(workdir):
+    """classes2.dex is our own code only; smali/ holds it."""
     dex = os.path.join(workdir, 'classes2.dex')
-    run(['dalvik-exchange', '--dex', '--output=' + dex, classes])
+    run(['smali', 'a', os.path.join(HERE, 'smali'), '-o', dex])
     return open(dex, 'rb').read()
 
 
@@ -147,7 +146,7 @@ def main():
     assert sha == ORIG_SHA256, 'this is not The Croods 1.3.1 APK the patch was written for: ' + sha
     os.makedirs(a.work, exist_ok=True)
 
-    dex2 = compile_java(a.work)
+    dex2 = assemble_java(a.work)
     offline = build_offline_assets(a.repo)
     zin = zipfile.ZipFile(a.apk)
     unsigned = os.path.join(a.work, 'unsigned.apk')
@@ -161,6 +160,8 @@ def main():
         data = zin.read(n)
         if n == ARM_LIB:
             data = patch_lib(data)
+        elif n == patch_gamescript.SCRIPT:
+            data = patch_gamescript.patch(data)
         elif n == SPLASH_SCRIPT:
             # launch page: the original script moves aside, a plain-source wrapper takes its place
             orig_splash = data
