@@ -12,10 +12,10 @@ Built on the fan project [croods-revival](https://github.com/Shelldock1/croods-r
 provides the reconstructed server data tables. Check that project for its own terms.
 
 ## What you get
-- Offline play: a Java port of the fake Rovio server runs inside the app on `127.0.0.1:18734`.
+- Offline play: a port of the fake Rovio server runs inside the app on `127.0.0.1:18734`.
 - Works on modern Android (target SDK raised, full-screen, notch aware).
 - Fixes for offline play (stuck NPCs and quests, upgrade costs not deducted).
-- **3 save slots** (Settings, "Save slots").
+- **3 save slots**, shown on the title screen, with automatic backups.
 - Rovio account buttons hidden on the launch page.
 - A full **economy overhaul** (prices, build times capped at 12 h, production, rewards). Numbers are in `patches/economy.py`.
 - Crash/diagnostic reports written to Downloads after an abnormal exit.
